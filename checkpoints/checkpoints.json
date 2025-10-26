@@ -1,0 +1,14 @@
+{
+  "HADOOP": {
+    "startAt": 0,
+    "lastUpdated": ""
+  },
+  "SPARK": {
+    "startAt": 0,
+    "lastUpdated": ""
+  },
+  "KAFKA": {
+    "startAt": 0,
+    "lastUpdated": ""
+  }
+}

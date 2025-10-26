@@ -1,0 +1,1 @@
+{"key":"HADOOP-1","fields":{"summary":"Test issue","description":"<p>Problem description</p>","comment":{"comments":[{"author":{"displayName":"Alice"},"created":"2025-10-01T00:00:00.000+0000","body":"<p>first comment</p>"}]},"issuetype":{"name":"Bug"},"labels":["bug"],"created":"2025-10-01T00:00:00.000+0000"}}
