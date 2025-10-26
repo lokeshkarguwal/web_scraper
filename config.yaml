@@ -1,0 +1,13 @@
+jira_base_url: "https://issues.apache.org/jira"
+projects:
+  - HADOOP
+  - SPARK
+  - KAFKA
+page_size: 50
+max_retries: 6
+timeout_seconds: 15
+output_dir: outputs
+checkpoint_file: checkpoints/checkpoints.json
+user_agent: "Apache-Jira-Scraper/1.0 (+https://github.com/youruser)"
+min_request_interval_seconds: 1.0
+workers: 4  # default concurrency per project; can be overridden via CLI
